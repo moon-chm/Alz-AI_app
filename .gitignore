@@ -1,0 +1,45 @@
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Git
+.git
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Build folders
+build/
+app/build/
+out/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+
+# APK / AAB outputs (ignore generated builds)
+*.aab
+
+# Keep APK if this is your source file
+# Remove next line if you WANT to upload APK
+# *.apk
+
+# Node / JS if present
+node_modules/
+npm-debug.log*
+
+# Python if present
+__pycache__/
+venv/
+.env
+
+# Decompiled temp folders
+tmp/
+cache/
